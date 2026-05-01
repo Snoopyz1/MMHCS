@@ -24,9 +24,6 @@ env/
 Thumbs.db
 
 # Project specific
-models/*.pkl
-models/*.bin
-datasets/*.csv
 *.log
 
 # Test artifacts
