@@ -176,4 +176,3 @@ pyright
 ## Giấy phép | License
 
 MIT License — Xem file [LICENSE](LICENSE)
-# WannyCry-MMHCS

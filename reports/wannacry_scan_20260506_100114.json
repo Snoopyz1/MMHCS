@@ -1,0 +1,51 @@
+{
+  "scan_time": "2026-05-06T10:01:14.796302+00:00",
+  "total_files": 4,
+  "verdicts": {
+    "wannacry": 2,
+    "suspicious": 2,
+    "benign": 0
+  },
+  "results": [
+    {
+      "file_path": "D:\\PTIT\\MMHCS\\m\\m\\74e14cc8497d3e696c8f30e353dddad3730caf19967b749b978c95d94fa599f6.exe",
+      "verdict": "wannacry",
+      "ml_score": 0.69,
+      "pe_suspicion_score": 0.3,
+      "yara_matches": "WannaCry_Strings,WannaCry_Killswitch,WannaCry_Mutex,WannaCry_Crypto_Imports",
+      "file_size": 3724083,
+      "sha256": "74e14cc8497d3e696c8f30e353dddad3730caf19967b749b978c95d94fa599f6",
+      "scan_time": "2026-05-06T10:01:06.876947+00:00"
+    },
+    {
+      "file_path": "D:\\PTIT\\MMHCS\\m\\m\\ed492db95034ca288dd52df88e3ce3ec7b146ffd854a394ac187f0553ef966d9.exe",
+      "verdict": "wannacry",
+      "ml_score": 0.69,
+      "pe_suspicion_score": 0.3,
+      "yara_matches": "WannaCry_Strings,WannaCry_Mutex,WannaCry_Crypto_Imports",
+      "file_size": 3723293,
+      "sha256": "ed492db95034ca288dd52df88e3ce3ec7b146ffd854a394ac187f0553ef966d9",
+      "scan_time": "2026-05-06T10:01:06.876947+00:00"
+    },
+    {
+      "file_path": "D:\\PTIT\\MMHCS\\m\\m\\52f418cf6a5177d34668b112a0eb6c3621d7f1fbc046caded45d3750513f539d.exe",
+      "verdict": "suspicious",
+      "ml_score": 0.955,
+      "pe_suspicion_score": 0.0,
+      "yara_matches": "",
+      "file_size": 6402560,
+      "sha256": "52f418cf6a5177d34668b112a0eb6c3621d7f1fbc046caded45d3750513f539d",
+      "scan_time": "2026-05-06T10:01:06.876947+00:00"
+    },
+    {
+      "file_path": "D:\\PTIT\\MMHCS\\m\\m\\695114d5f50f7ec14eee514b7390c18de275b820f22af27139832b594f798f0c.exe",
+      "verdict": "suspicious",
+      "ml_score": 0.885,
+      "pe_suspicion_score": 0.0,
+      "yara_matches": "",
+      "file_size": 25155584,
+      "sha256": "695114d5f50f7ec14eee514b7390c18de275b820f22af27139832b594f798f0c",
+      "scan_time": "2026-05-06T10:01:06.876947+00:00"
+    }
+  ]
+}
